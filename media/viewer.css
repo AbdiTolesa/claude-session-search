@@ -1,0 +1,222 @@
+* {
+	box-sizing: border-box;
+}
+
+body {
+	margin: 0;
+	padding: 0 0 48px;
+	font-family: var(--vscode-font-family);
+	font-size: var(--vscode-font-size);
+	line-height: 1.55;
+	color: var(--vscode-editor-foreground);
+	background: var(--vscode-editor-background);
+}
+
+#root {
+	max-width: 900px;
+	margin: 0 auto;
+	padding: 0 20px;
+}
+
+.conversation-header {
+	position: sticky;
+	top: 0;
+	z-index: 2;
+	padding: 16px 0 10px;
+	background: var(--vscode-editor-background);
+	border-bottom: 1px solid var(--vscode-panel-border, rgba(128, 128, 128, 0.3));
+}
+
+.conversation-header h1 {
+	margin: 0;
+	font-size: 1.25em;
+	font-weight: 600;
+	overflow-wrap: anywhere;
+}
+
+.meta {
+	margin: 4px 0 0;
+	font-size: 0.85em;
+	color: var(--vscode-descriptionForeground);
+	overflow-wrap: anywhere;
+}
+
+.actions {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	margin-top: 8px;
+}
+
+button {
+	font-family: inherit;
+	font-size: 0.9em;
+	padding: 3px 10px;
+	border: none;
+	border-radius: 2px;
+	cursor: pointer;
+	color: var(--vscode-button-foreground);
+	background: var(--vscode-button-background);
+}
+
+button:hover {
+	background: var(--vscode-button-hoverBackground);
+}
+
+button:focus-visible {
+	outline: 1px solid var(--vscode-focusBorder);
+	outline-offset: 1px;
+}
+
+.note {
+	font-size: 0.8em;
+	color: var(--vscode-descriptionForeground);
+	opacity: 0.8;
+}
+
+.conversation {
+	padding-top: 14px;
+}
+
+.message {
+	padding: 10px 12px;
+	margin-bottom: 10px;
+	border-radius: 4px;
+	border-left: 2px solid transparent;
+}
+
+.message-user {
+	background: var(--vscode-textBlockQuote-background, rgba(128, 128, 128, 0.08));
+	border-left-color: var(--vscode-textLink-foreground);
+}
+
+.message.focused {
+	outline: 1px solid var(--vscode-focusBorder);
+}
+
+.who {
+	display: flex;
+	justify-content: space-between;
+	gap: 10px;
+	margin-bottom: 4px;
+	font-size: 0.8em;
+}
+
+.name {
+	font-weight: 600;
+	text-transform: uppercase;
+	letter-spacing: 0.04em;
+	color: var(--vscode-descriptionForeground);
+}
+
+.time {
+	color: var(--vscode-descriptionForeground);
+	opacity: 0.7;
+}
+
+.prose {
+	margin: 0 0 8px;
+	white-space: pre-wrap;
+	overflow-wrap: anywhere;
+}
+
+.prose:last-child {
+	margin-bottom: 0;
+}
+
+.code {
+	margin: 8px 0;
+	border: 1px solid var(--vscode-panel-border, rgba(128, 128, 128, 0.3));
+	border-radius: 4px;
+	overflow: hidden;
+	background: var(--vscode-textCodeBlock-background, rgba(128, 128, 128, 0.1));
+}
+
+.code-bar {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	padding: 2px 6px 2px 10px;
+	background: rgba(128, 128, 128, 0.12);
+}
+
+.language {
+	font-size: 0.75em;
+	text-transform: uppercase;
+	letter-spacing: 0.05em;
+	color: var(--vscode-descriptionForeground);
+}
+
+.copy {
+	font-size: 0.75em;
+	padding: 1px 8px;
+	color: var(--vscode-button-secondaryForeground, var(--vscode-button-foreground));
+	background: var(--vscode-button-secondaryBackground, transparent);
+}
+
+.copy:hover {
+	background: var(--vscode-button-secondaryHoverBackground, var(--vscode-button-hoverBackground));
+}
+
+pre {
+	margin: 0;
+	padding: 10px;
+	overflow-x: auto;
+}
+
+code {
+	font-family: var(--vscode-editor-font-family, monospace);
+	font-size: var(--vscode-editor-font-size, 0.92em);
+	white-space: pre;
+}
+
+.tool {
+	margin: 4px 0;
+	font-size: 0.82em;
+	font-family: var(--vscode-editor-font-family, monospace);
+	color: var(--vscode-descriptionForeground);
+	opacity: 0.8;
+}
+
+.inline-note {
+	margin: 4px 0;
+	font-size: 0.85em;
+	color: var(--vscode-descriptionForeground);
+}
+
+.thinking {
+	margin: 6px 0;
+	padding: 6px 10px;
+	border-radius: 4px;
+	background: rgba(128, 128, 128, 0.08);
+	font-size: 0.92em;
+	color: var(--vscode-descriptionForeground);
+}
+
+.thinking summary {
+	cursor: pointer;
+	font-size: 0.85em;
+	text-transform: uppercase;
+	letter-spacing: 0.04em;
+}
+
+.thinking p {
+	margin: 6px 0 0;
+	white-space: pre-wrap;
+	overflow-wrap: anywhere;
+}
+
+.notice {
+	margin: 14px 0;
+	text-align: center;
+	font-size: 0.8em;
+	text-transform: uppercase;
+	letter-spacing: 0.06em;
+	color: var(--vscode-descriptionForeground);
+}
+
+mark {
+	background: var(--vscode-editor-findMatchHighlightBackground, rgba(234, 92, 0, 0.33));
+	color: inherit;
+	border-radius: 2px;
+}

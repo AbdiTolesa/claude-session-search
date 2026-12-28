@@ -1,0 +1,147 @@
+{
+	"name": "claude-session-search",
+	"displayName": "Session Search for Claude Code",
+	"description": "Search the full text of your local Claude Code sessions, across every project. Unofficial; not made by Anthropic.",
+	"version": "0.1.1",
+	"license": "MIT",
+	"publisher": "unpublished",
+	"engines": {
+		"vscode": "^1.85.0"
+	},
+	"categories": [
+		"Other"
+	],
+	"keywords": [
+		"claude",
+		"claude code",
+		"search",
+		"history",
+		"sessions"
+	],
+	"main": "./src/extension.js",
+	"activationEvents": [],
+	"capabilities": {
+		"untrustedWorkspaces": {
+			"supported": true,
+			"description": "The extension only reads session files from your Claude config directory."
+		},
+		"virtualWorkspaces": true
+	},
+	"contributes": {
+		"viewsContainers": {
+			"activitybar": [
+				{
+					"id": "claudeSessionSearch",
+					"title": "Claude Session Search",
+					"icon": "media/icon.svg"
+				}
+			]
+		},
+		"views": {
+			"claudeSessionSearch": [
+				{
+					"type": "webview",
+					"id": "claudeSessionSearch.sessions",
+					"name": "Sessions",
+					"icon": "media/icon.svg"
+				}
+			]
+		},
+		"commands": [
+			{
+				"command": "claudeSessionSearch.refresh",
+				"title": "Refresh Sessions",
+				"category": "Claude Session Search",
+				"icon": "$(refresh)"
+			},
+			{
+				"command": "claudeSessionSearch.focusSearch",
+				"title": "Search Sessions",
+				"category": "Claude Session Search",
+				"icon": "$(search)"
+			},
+			{
+				"command": "claudeSessionSearch.openSession",
+				"title": "Open Session",
+				"category": "Claude Session Search"
+			},
+			{
+				"command": "claudeSessionSearch.resumeSession",
+				"title": "Resume Session in Terminal",
+				"category": "Claude Session Search"
+			}
+		],
+		"menus": {
+			"view/title": [
+				{
+					"command": "claudeSessionSearch.refresh",
+					"when": "view == claudeSessionSearch.sessions",
+					"group": "navigation"
+				}
+			],
+			"commandPalette": [
+				{
+					"command": "claudeSessionSearch.openSession",
+					"when": "false"
+				},
+				{
+					"command": "claudeSessionSearch.resumeSession",
+					"when": "false"
+				}
+			]
+		},
+		"keybindings": [
+			{
+				"command": "claudeSessionSearch.focusSearch",
+				"key": "ctrl+alt+f",
+				"mac": "cmd+alt+f"
+			}
+		],
+		"configuration": {
+			"title": "Claude Session Search",
+			"properties": {
+				"claudeSessionSearch.configDir": {
+					"type": "string",
+					"default": "",
+					"markdownDescription": "Claude config directory to read sessions from. Leave empty to use `CLAUDE_CONFIG_DIR`, or `~/.claude` when that is unset."
+				},
+				"claudeSessionSearch.autoRefresh": {
+					"type": "boolean",
+					"default": true,
+					"description": "Re-read changed session files while the panel is visible."
+				},
+				"claudeSessionSearch.refreshIntervalSeconds": {
+					"type": "number",
+					"default": 15,
+					"minimum": 3,
+					"maximum": 600,
+					"description": "How often to look for changed session files while the panel is visible."
+				},
+				"claudeSessionSearch.resumeCommand": {
+					"type": "string",
+					"default": "claude --resume",
+					"description": "Command run in the terminal to resume a session. The session id is appended."
+				},
+				"claudeSessionSearch.showThinking": {
+					"type": "boolean",
+					"default": true,
+					"description": "Show Claude's thinking in the conversation view, collapsed by default."
+				},
+				"claudeSessionSearch.maxSessionFileMB": {
+					"type": "number",
+					"default": 512,
+					"minimum": 1,
+					"description": "Largest session file to read, in megabytes. Files above this are listed in the output channel and left out."
+				}
+			}
+		}
+	},
+	"scripts": {
+		"test": "node --test test/",
+		"package": "npx @vscode/vsce package"
+	},
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/your-name/claude-session-search"
+	}
+}
