@@ -1,7 +1,6 @@
 .vscode/**
 .github/**
 test/**
-HANDOFF.MD
 .gitignore
 .editorconfig
 **/*.map
