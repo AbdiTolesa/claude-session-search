@@ -4,7 +4,7 @@
 	"description": "Search the full text of your local Claude Code sessions, across every project. Unofficial; not made by Anthropic.",
 	"version": "0.1.1",
 	"license": "MIT",
-	"publisher": "unpublished",
+	"publisher": "AbdiTolesa",
 	"engines": {
 		"vscode": "^1.85.0"
 	},
@@ -142,6 +142,10 @@
 	},
 	"repository": {
 		"type": "git",
-		"url": "https://github.com/your-name/claude-session-search"
-	}
+		"url": "https://github.com/AbdiTolesa/claude-session-search.git"
+	},
+	"bugs": {
+		"url": "https://github.com/AbdiTolesa/claude-session-search/issues"
+	},
+	"homepage": "https://github.com/AbdiTolesa/claude-session-search#readme"
 }

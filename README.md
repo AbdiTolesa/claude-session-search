@@ -53,7 +53,7 @@ From a packaged file:
 
 ```sh
 npx @vscode/vsce package
-code --install-extension claude-session-search-0.1.0.vsix
+code --install-extension claude-session-search-0.1.1.vsix
 ```
 
 Or open this folder in VS Code and press <kbd>F5</kbd> to run it in the

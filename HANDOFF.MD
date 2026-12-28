@@ -3,7 +3,7 @@
 ## Status
 
 **Version 1 is built and packaged.** 61 tests pass (`node --test test/`), and
-`claude-session-search-0.1.0.vsix` (29.6 KB, no dependencies) is in this folder.
+`claude-session-search-0.1.1.vsix` (31 KB, no dependencies) is in this folder.
 Not yet tried in the Extension Development Host — that needs someone at the
 keyboard (<kbd>F5</kbd>).
 
@@ -88,9 +88,14 @@ test/         61 tests over invented sample sessions, plus VS Code and DOM stubs
 
 ## Still to decide
 
-- Final name and Marketplace publisher ID. `package.json` says
-  `publisher: "unpublished"` and the repository URL is a placeholder; both must
-  change before publishing.
+- **Answered:** the name is `claude-session-search`, the repository is
+  https://github.com/AbdiTolesa/claude-session-search and `publisher` is set to
+  `AbdiTolesa`. That publisher ID must exist on the Visual Studio Marketplace
+  before `vsce publish` will accept it — create it at
+  https://marketplace.visualstudio.com/manage, and change the field if you
+  register a different name.
+- A Marketplace listing wants a 128×128 PNG `icon` in `package.json`; only the
+  monochrome Activity Bar `media/icon.svg` exists so far.
 - **Answered:** Claude Code's extension offers no command that opens a given
   session — `claude-vscode.reopenClosedSession` takes no argument and reopens
   only the last closed one. The terminal remains the only route. Worth
