@@ -11,6 +11,11 @@
 	"categories": [
 		"Other"
 	],
+	"icon": "media/icon.png",
+	"galleryBanner": {
+		"color": "#20222F",
+		"theme": "dark"
+	},
 	"keywords": [
 		"claude",
 		"claude code",
