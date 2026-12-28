@@ -1,8 +1,8 @@
 {
 	"name": "claude-session-search",
-	"displayName": "Session Search for Claude Code",
+	"displayName": "Claude Code Session Search",
 	"description": "Search the full text of your local Claude Code sessions, across every project. Unofficial; not made by Anthropic.",
-	"version": "0.1.1",
+	"version": "0.1.2",
 	"license": "MIT",
 	"publisher": "AbdiTolesa",
 	"engines": {
@@ -37,7 +37,7 @@
 			"activitybar": [
 				{
 					"id": "claudeSessionSearch",
-					"title": "Claude Session Search",
+					"title": "Claude Code Session Search",
 					"icon": "media/icon.svg"
 				}
 			]
@@ -56,24 +56,24 @@
 			{
 				"command": "claudeSessionSearch.refresh",
 				"title": "Refresh Sessions",
-				"category": "Claude Session Search",
+				"category": "Claude Code Session Search",
 				"icon": "$(refresh)"
 			},
 			{
 				"command": "claudeSessionSearch.focusSearch",
 				"title": "Search Sessions",
-				"category": "Claude Session Search",
+				"category": "Claude Code Session Search",
 				"icon": "$(search)"
 			},
 			{
 				"command": "claudeSessionSearch.openSession",
 				"title": "Open Session",
-				"category": "Claude Session Search"
+				"category": "Claude Code Session Search"
 			},
 			{
 				"command": "claudeSessionSearch.resumeSession",
 				"title": "Resume Session in Terminal",
-				"category": "Claude Session Search"
+				"category": "Claude Code Session Search"
 			}
 		],
 		"menus": {
@@ -103,7 +103,7 @@
 			}
 		],
 		"configuration": {
-			"title": "Claude Session Search",
+			"title": "Claude Code Session Search",
 			"properties": {
 				"claudeSessionSearch.configDir": {
 					"type": "string",

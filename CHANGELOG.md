@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.2 — 2026-12-28
+
+- Renamed the extension to **Claude Code Session Search**.
+
 ## 0.1.1 — 2026-12-28
 
 First version.

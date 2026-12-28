@@ -1,4 +1,4 @@
-# Session Search for Claude Code
+# Claude Code Session Search
 
 Search the full text of your local Claude Code sessions, across every project,
 from a panel in VS Code.
@@ -61,7 +61,7 @@ Extension Development Host.
 
 ## Using it
 
-Open the magnifier icon in the Activity Bar, or run **Claude Session Search:
+Open the magnifier icon in the Activity Bar, or run **Claude Code Session Search:
 Search Sessions** from the Command Palette (<kbd>Cmd/Ctrl</kbd> +
 <kbd>Alt</kbd> + <kbd>F</kbd>).
 

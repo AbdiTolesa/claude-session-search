@@ -1,4 +1,4 @@
-# Handoff: Session Search for Claude Code (unofficial VS Code extension)
+# Handoff: Claude Code Session Search (unofficial VS Code extension)
 
 ## Status
 

@@ -1,7 +1,7 @@
 'use strict'
 
 /**
- * Session Search for Claude Code — an unofficial extension, not made by
+ * Claude Code Session Search — an unofficial extension, not made by
  * Anthropic. It only ever reads from the Claude config directory, and makes
  * no network requests of any kind.
  */
@@ -131,7 +131,7 @@ async function resumeSession( id ) {
  * @param {vscode.ExtensionContext} context
  */
 function activate( context ) {
-	output = vscode.window.createOutputChannel( 'Claude Session Search' )
+	output = vscode.window.createOutputChannel( 'Claude Code Session Search' )
 	context.subscriptions.push( output )
 
 	index = new SessionIndex( { dir: currentProjectsDir(), maxFileBytes: currentMaxFileBytes() } )
