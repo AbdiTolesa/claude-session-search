@@ -64,7 +64,7 @@ From a packaged file:
 
 ```sh
 npx @vscode/vsce package
-code --install-extension claude-session-search-0.1.1.vsix
+code --install-extension claude-session-search-0.1.2.vsix
 ```
 
 Or open this folder in VS Code and press <kbd>F5</kbd> to run it in the
@@ -118,7 +118,7 @@ only what it needs for the conversation:
 No dependencies and no build step: it is plain JavaScript.
 
 ```sh
-node --test test/       # 48 tests, pure Node, no VS Code needed
+node --test test/       # 68 tests, pure Node, no VS Code needed
 ```
 
 The parser, search and index in `src/core/` never import `vscode`, so they run
