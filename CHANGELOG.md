@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.3 — 2026-12-30
+
+- Added screenshots of the panel and of a search to the README.
+- Corrected the version in the install example and the test count.
+
 ## 0.1.2 — 2026-12-28
 
 - Renamed the extension to **Claude Code Session Search**.
