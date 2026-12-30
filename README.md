@@ -6,6 +6,17 @@ from a panel in VS Code.
 **This is an unofficial extension. It is not made by, endorsed by, or affiliated
 with Anthropic.** "Claude" and "Claude Code" belong to Anthropic.
 
+## What it looks like
+
+The panel lists every session, newest first, with the search box above it:
+
+![The Sessions panel in the VS Code sidebar: a search box above a list of sessions, each showing its title, project, branch, date and message count](images/sessions.png)
+
+Typing highlights every match, and widening the date filter to **Any time**
+searches as far back as your sessions go:
+
+![Search results for the word "pagination": three matching sessions, each showing the lines that matched with the word highlighted](images/search.png)
+
 ## What it does
 
 - A search box sits directly above the list of sessions. Empty search shows
